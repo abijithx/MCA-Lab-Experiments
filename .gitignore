@@ -1,0 +1,48 @@
+# C: compiled objects, libraries and executables
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+*.dSYM/
+a.out
+program
+
+# Python: caches, virtual environments and packaging
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Web development: dependencies and generated output
+node_modules/
+vendor/
+dist/
+build/
+.next/
+.vite/
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
