@@ -6,7 +6,7 @@ A collection of laboratory experiments completed during my Master of Computer Ap
 
 | Subject | Technologies | Experiments |
 | --- | --- | --- |
-| [Programming](Semester-1/1-Programming/) | Python | Pending |
+| [Programming](Semester-1/1-Programming/) | Python | 31 |
 | [Data Structures](Semester-1/2-Data-Structures/) | C | 23 |
 | [Web Technology](Semester-1/3-Web-Technology/) | HTML, CSS, JavaScript, PHP, MySQL | Pending |
 

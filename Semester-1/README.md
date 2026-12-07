@@ -2,7 +2,7 @@
 
 | Subject | Technologies | Experiments |
 | --- | --- | --- |
-| [Programming](1-Programming/) | Python | Pending |
+| [Programming](1-Programming/) | Python | 31 |
 | [Data Structures](2-Data-Structures/) | C | 23 |
 | [Web Technology](3-Web-Technology/) | HTML, CSS, JavaScript, PHP, MySQL | Pending |
 
